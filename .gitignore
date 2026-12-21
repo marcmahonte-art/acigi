@@ -2,7 +2,9 @@
 node_modules/
 .next/
 .next-*/
+.next-stale*/
 out/
+out-stale*/
 *.tsbuildinfo
 
 # Fichiers temporaires de travail/QA
