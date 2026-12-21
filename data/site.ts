@@ -45,7 +45,7 @@ export type NavItem = {
 
 export const mainNav: NavItem[] = [
   { label: "Accueil", href: "/" },
-  { label: "À propos", href: "/a-propos" },
+  { label: "Le groupe", href: "/a-propos" },
   { label: "Expertises", href: "/expertises" },
   { label: "Secteurs", href: "/secteurs" },
   { label: "Projets", href: "/projets" },
@@ -54,7 +54,7 @@ export const mainNav: NavItem[] = [
 
 export const footerNav = [
   { label: "Accueil", href: "/" },
-  { label: "À propos", href: "/a-propos" },
+  { label: "Le groupe", href: "/a-propos" },
   { label: "Expertises", href: "/expertises" },
   { label: "Secteurs", href: "/secteurs" },
   { label: "Projets", href: "/projets" },

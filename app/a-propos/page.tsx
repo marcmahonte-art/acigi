@@ -70,7 +70,7 @@ export default function AProposPage() {
       <section className="bg-paper py-20 md:py-28">
         <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-6">
-            <div className="reveal-img relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-lg border border-line bg-white p-8 shadow-card">
+            <div className="reveal-img flex aspect-[4/5] items-center justify-center px-4">
               <Image
                 src={withBasePath("/brand/acigi-logo-original.png")}
                 alt="Logo officiel ACIGI — Alpha Complexe Ingénierie Groupe International"

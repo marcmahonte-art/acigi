@@ -56,7 +56,7 @@ export function GroupPresentation() {
           </div>
         </Reveal>
         <Reveal delay={0.1} className="lg:col-span-6">
-          <div className="reveal-img relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-lg border border-line bg-white p-8 shadow-card md:aspect-[5/4] lg:aspect-[4/5]">
+          <div className="reveal-img flex aspect-[4/5] items-center justify-center px-4 md:aspect-[5/4] lg:aspect-[4/5]">
             <Image
               src={withBasePath("/brand/acigi-logo-original.png")}
               alt="Logo officiel ACIGI — Alpha Complexe Ingénierie Groupe International"
