@@ -37,6 +37,15 @@ export default function AProposPage() {
       <section className="bg-cream py-20 md:py-28">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
+            <div className="mb-8 border-l-2 border-yellow pl-5">
+              <Image
+                src={withBasePath("/brand/acigi-logo-original.png")}
+                alt="Logo officiel ACIGI — Alpha Complexe Ingénierie Groupe International"
+                width={1296}
+                height={985}
+                className="h-28 w-auto md:h-32"
+              />
+            </div>
             <SectionHeader eyebrow="Identité" title="Le groupe en quelques repères" />
             <p className="pretty mt-5 text-sm leading-relaxed text-muted">
               Les informations ci-dessous sont issues de la présentation institutionnelle
