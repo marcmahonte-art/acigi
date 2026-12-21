@@ -25,15 +25,6 @@ export function GroupPresentation() {
     <section className="bg-cream py-24 md:py-32">
       <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-6">
-          <div className="mb-8 border-l-2 border-yellow pl-5">
-            <Image
-              src={withBasePath("/brand/acigi-logo-original.png")}
-              alt="Logo officiel ACIGI — Alpha Complexe Ingénierie Groupe International"
-              width={1296}
-              height={985}
-              className="h-24 w-auto md:h-28"
-            />
-          </div>
           <p className="eyebrow flex items-center gap-3 text-action">
             <span aria-hidden className="inline-block h-px w-8 bg-action" />
             Le groupe
@@ -65,13 +56,14 @@ export function GroupPresentation() {
           </div>
         </Reveal>
         <Reveal delay={0.1} className="lg:col-span-6">
-          <div className="reveal-img relative aspect-[4/5] overflow-hidden rounded-lg border border-line bg-navy shadow-card md:aspect-[5/4] lg:aspect-[4/5]">
+          <div className="reveal-img relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-lg border border-line bg-white p-8 shadow-card md:aspect-[5/4] lg:aspect-[4/5]">
             <Image
-              src={withBasePath("/images/engineer.jpg")}
-              alt="Ingénieur africain en casque et gilet de sécurité sur un chantier industriel"
-              fill
+              src={withBasePath("/brand/acigi-logo-original.png")}
+              alt="Logo officiel ACIGI — Alpha Complexe Ingénierie Groupe International"
+              width={1296}
+              height={985}
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover object-center"
+              className="h-auto w-full max-w-sm object-contain"
             />
           </div>
           <p className="mt-3 font-mono text-xs uppercase tracking-[0.18em] text-muted">
