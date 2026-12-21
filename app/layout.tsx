@@ -1,28 +1,29 @@
 import type { Metadata } from "next";
-import { Manrope, Inter, Roboto_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { rootMetadata } from "@/lib/metadata";
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+// Polices embarquées : le build ne dépend pas de Google Fonts (fiabilité CI).
+const manrope = localFont({
+  src: "./fonts/manrope-latin-var.woff2",
   variable: "--font-manrope",
+  weight: "600 800",
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const inter = localFont({
+  src: "./fonts/inter-latin-var.woff2",
   variable: "--font-inter",
+  weight: "400 600",
   display: "swap",
 });
 
-const robotoMono = Roboto_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const robotoMono = localFont({
+  src: "./fonts/roboto-mono-latin-var.woff2",
   variable: "--font-roboto-mono",
+  weight: "400 500",
   display: "swap",
 });
 
