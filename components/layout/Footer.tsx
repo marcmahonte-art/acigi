@@ -12,11 +12,11 @@ export function Footer() {
       <div className="container-site grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-20">
         <div className="lg:col-span-4">
           <Image
-            src={withBasePath("/brand/acigi-logo-white.png")}
+            src={withBasePath("/brand/acigi-footer-white.png")}
             alt="Logo ACIGI, Alpha Complexe Ingénierie Groupe International"
-            width={1296}
-            height={985}
-            className="h-28 w-auto"
+            width={790}
+            height={801}
+            className="h-32 w-auto md:h-36"
           />
           <p className="pretty mt-6 max-w-sm text-sm leading-relaxed text-gray">
             {site.positioning}. {site.signature}.

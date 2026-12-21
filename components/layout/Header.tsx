@@ -66,12 +66,12 @@ export function Header() {
           aria-label="ACIGI, retour à l'accueil"
         >
           <Image
-            src={withBasePath("/brand/acigi-lockup-white.png")}
-            alt="Logo ACIGI"
-            width={795}
-            height={200}
+            src={withBasePath("/brand/acigi-header-white.png")}
+            alt="Logo ACIGI, Alpha Complexe Ingénierie Groupe International"
+            width={1106}
+            height={379}
             priority
-            className="h-10 w-auto"
+            className="h-14 w-auto md:h-16"
           />
         </Link>
 
