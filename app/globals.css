@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/* ============================================================
+   ACIGI — Design tokens (source unique de vérité)
+   Palette institutionnelle : navy dominant, bleu actions,
+   vert/jaune/rouge en accents parcimonieux (logo).
+   ============================================================ */
+@theme {
+  --color-navy: #101b2b;
+  --color-navy-soft: #16233a;
+  --color-navy-line: #2a3a55;
+  --color-blue: #2388d1;
+  --color-action: #1b6fa8;
+  --color-action-hover: #155a8a;
+  --color-green: #55a66a;
+  --color-yellow: #f2c230;
+  --color-red: #d94a42;
+  --color-cream: #f5f3ed;
+  --color-paper: #ffffff;
+  --color-gray: #89939e;
+  --color-muted: #5b6570;
+  --color-line: #e3e0d8;
+  --color-ink: #101b2b;
+
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-roboto-mono), ui-monospace, "SF Mono", monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-card: 0 1px 2px rgb(16 27 43 / 0.04), 0 8px 24px rgb(16 27 43 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(16 27 43 / 0.06), 0 16px 40px rgb(16 27 43 / 0.12);
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-yellow);
+  color: var(--color-navy);
+}
+
+/* Focus visible everywhere (WCAG 2.4.7) */
+:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* ---------- Typographic helpers ---------- */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.balance {
+  text-wrap: balance;
+}
+
+.pretty {
+  text-wrap: pretty;
+}
+
+/* ---------- Layout ---------- */
+.container-site {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1440px;
+  padding-inline: 1.25rem;
+}
+@media (min-width: 768px) {
+  .container-site {
+    padding-inline: 2.5rem;
+  }
+}
+@media (min-width: 1280px) {
+  .container-site {
+    padding-inline: 4rem;
+  }
+}
+
+.container-read {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1280px;
+}
+
+/* ---------- Motion (sobriété institutionnelle) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-img img {
+    transition: transform 0.3s var(--ease-soft);
+  }
+  .group:hover .reveal-img img {
+    transform: scale(1.03);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Scrollbar discrète (desktop) ---------- */
+@media (min-width: 1024px) {
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-cream);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-navy-line);
+    border-radius: 8px;
+  }
+}

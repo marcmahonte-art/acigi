@@ -1,0 +1,19 @@
+# Dépendances et artefacts de build
+node_modules/
+.next/
+.next-*/
+out/
+*.tsbuildinfo
+
+# Fichiers temporaires de travail/QA
+.tmp*
+SLOP_REPORT.md
+
+# Logs et environnement
+*.log
+.env*
+!.env.example
+
+# Système
+.DS_Store
+Thumbs.db
