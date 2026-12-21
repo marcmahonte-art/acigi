@@ -68,7 +68,7 @@ export const projets: Projet[] = [
     name: "Partenariats académiques et formation",
     secteur: "Formation & capital humain",
     image: "/images/project-academic.jpg",
-    alt: "Étudiants ingénieurs africains en laboratoire universitaire avec un enseignant",
+    alt: "Intervenant en costume présentant un schéma sur un tableau blanc lors d'une session de formation",
     presentation:
       "Coopérations présentées avec des institutions de formation pour le développement des compétences professionnelles.",
     status: "Initiative — en structuration",
