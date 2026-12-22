@@ -12,6 +12,7 @@ import {
   ActualitesSection,
   ContactCTA,
 } from "@/components/sections/home/HomeSections";
+import { AssistantDemo } from "@/components/ui/AssistantDemo";
 import { site } from "@/data/site";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -56,6 +57,7 @@ export default function HomePage() {
       <PartenairesSection />
       <ActualitesSection />
       <ContactCTA />
+      <AssistantDemo />
     </>
   );
 }
