@@ -96,7 +96,7 @@ export function AssistantDemo() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={reducedMotion ? undefined : { opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.2 }}
-            className="fixed bottom-20 right-4 z-50 flex h-[calc(100vh-8rem)] w-[calc(100vw-2rem)] max-w-sm flex-col overflow-hidden rounded-lg border border-navy-line bg-paper shadow-lift sm:bottom-24 sm:right-6 sm:h-[520px] sm:w-96"
+            className="fixed bottom-20 right-4 z-50 flex h-[min(520px,calc(100vh-8rem))] w-[calc(100vw-2rem)] max-w-sm flex-col overflow-hidden rounded-lg border border-navy-line bg-paper shadow-lift sm:bottom-24 sm:right-6 sm:w-96"
           >
             {/* En-tête */}
             <div className="flex items-center justify-between gap-3 bg-navy px-4 py-3 text-paper">
